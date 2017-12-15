@@ -1,4 +1,4 @@
 Welcome to the SudoGameEngine wiki!
 
-To get started read the examples found at __INSERT__ 
+To get started read the examples found in __Getting Started__ 
 
